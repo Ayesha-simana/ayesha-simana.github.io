@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090f">
+  <meta name="description" content="Ayesha Simana M — IT student and aspiring software engineer. Explore my skills and projects.">
+  <title>Ayesha Simana M | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">ayesha<span>.dev</span></a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Contact Me ↗</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span class="status-dot"></span> ASPIRING SOFTWARE ENGINEER</p>
+
+        <h1>Hi, I'm <span class="gradient-text">Ayesha</span>.<br>
+          I build ideas into <span class="outline-text">reality.</span>
+        </h1>
+
+        <p class="hero-description">
+          I'm an Information Technology student passionate about
+          software development, Python, and AI-powered solutions.
+          I enjoy creating meaningful projects that solve real-world problems.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+          <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/ayesha-simana-5a9381424/"
+             target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Developer illustration">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>developer.py</span>
+          </div>
+          <div class="code-body">
+            <p><span class="pink">class</span> <span class="purple">Developer</span>:</p>
+            <p class="indent"><span class="pink">def</span> <span class="blue">__init__</span>(self):</p>
+            <p class="indent2">self.name = <span class="green">"Ayesha"</span></p>
+            <p class="indent2">self.field = <span class="green">"IT"</span></p>
+            <p class="indent2">self.focus = [</p>
+            <p class="indent3"><span class="green">"Software"</span>,</p>
+            <p class="indent3"><span class="green">"Python"</span>,</p>
+            <p class="indent3"><span class="green">"AI"</span></p>
+            <p class="indent2">]</p>
+            <p class="indent"><span class="pink">def</span> <span class="blue">build</span>(self):</p>
+            <p class="indent2"><span class="pink">return</span> <span class="green">"Something meaningful"</span></p>
+            <p class="cursor-line"><span class="cursor"></span></p>
+          </div>
+        </div>
+        <div class="floating-tag tag-top">✦ Creative Thinker</div>
+        <div class="floating-tag tag-bottom">{" "}Code. Learn. Build.</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span class="gradient-text">Me</span></h2>
+        <p>A curious mind with a passion for technology.</p>
+      </div>
+
+      <div class="about-card reveal">
+        <div class="about-symbol">&lt;/&gt;</div>
+        <div>
+          <h3>Turning curiosity into code.</h3>
+          <p>
+            I'm pursuing a B.Tech in Information Technology at SSM College
+            of Engineering. I'm developing my programming and problem-solving
+            skills while exploring software engineering and artificial intelligence.
+            My goal is to build useful applications, keep learning, and grow
+            into a skilled software engineer.
+          </p>
+          <div class="about-facts">
+            <span>🎓 IT Student</span>
+            <span>💻 Software Development</span>
+            <span>✦ Lifelong Learner</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Technical <span class="gradient-text">Skills</span></h2>
+        <p>Technologies I'm learning and using in my projects.</p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <span class="skill-icon">&lt;/&gt;</span>
+          <h3>Web Development</h3>
+          <p>HTML · CSS · JavaScript</p>
+        </article>
+        <article class="skill-card reveal">
+          <span class="skill-icon">Py</span>
+          <h3>Programming</h3>
+          <p>Python · Problem Solving</p>
+        </article>
+        <article class="skill-card reveal">
+          <span class="skill-icon">DB</span>
+          <h3>Database</h3>
+          <p>SQL · Firebase</p>
+        </article>
+        <article class="skill-card reveal">
+          <span class="skill-icon">AI</span>
+          <h3>Exploring AI</h3>
+          <p>Artificial Intelligence · Generative AI</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+        <p>Ideas focused on solving real-world problems.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-top project-purple">
+            <span class="project-number">01</span>
+            <span class="project-symbol">♡</span>
+          </div>
+          <div class="project-content">
+            <span class="project-type">SOCIAL IMPACT</span>
+            <h3>LifeLink</h3>
+            <p>
+              An emergency-support concept connecting people with
+              blood donors and providing a SafeHer safety feature.
+            </p>
+            <div class="tags"><span>Python</span><span>Flask</span><span>Firebase</span></div>
+            <a href="#contact" class="project-link">Discuss Project ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top project-blue">
+            <span class="project-number">02</span>
+            <span class="project-symbol">✓</span>
+          </div>
+          <div class="project-content">
+            <span class="project-type">PRODUCT AUTHENTICITY</span>
+            <h3>PackSure</h3>
+            <p>
+              A concept focused on helping consumers identify potentially
+              fake products and check packaging information.
+            </p>
+            <div class="tags"><span>Web Development</span><span>Verification</span></div>
+            <a href="#contact" class="project-link">Discuss Project ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top project-pink">
+            <span class="project-number">03</span>
+            <span class="project-symbol">⌘</span>
+          </div>
+          <div class="project-content">
+            <span class="project-type">EDTECH</span>
+            <h3>NEXUS</h3>
+            <p>
+              A school-management concept designed to connect management,
+              teachers, students, and parents in one system.
+            </p>
+            <div class="tags"><span>Web Development</span><span>Education</span><span>AI Ideas</span></div>
+            <a href="#contact" class="project-link">Discuss Project ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MY JOURNEY</p>
+        <h2>Education & <span class="gradient-text">Achievements</span></h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-date">2025 — 2029</p>
+          <h3>B.Tech — Information Technology</h3>
+          <p>SSM College of Engineering, Namakkal</p>
+          <span class="timeline-note">Currently pursuing</span>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-date">ACHIEVEMENT</p>
+          <h3>Fanta Fest — First Prize</h3>
+          <p>Recognized for achievement and participation.</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-date">CERTIFICATIONS</p>
+          <h3>Learning Beyond the Classroom</h3>
+          <p>Technical courses, certificates, and workshops.</p>
+          <p class="muted">Add your verified certificate names here.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="eyebrow">HAVE AN IDEA?</p>
+        <h2>Let's build something <span class="gradient-text">great.</span></h2>
+        <p>Interested in projects, learning opportunities, or connecting with me?</p>
+        <a class="btn btn-primary" href="mailto:YOUR_EMAIL@example.com">Email Me ↗</a>
+        <div class="contact-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/ayesha-simana-5a9381424/"
+             target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">ayesha<span>.dev</span></a>
+      <p>Designed & built with care by Ayesha Simana M.</p>
+      <a href="#home" class="back-top" aria-label="Back to top">↑</a>
+    </div>
+    <p class="copyright">© <span id="year"></span> Ayesha Simana M. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
